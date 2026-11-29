@@ -1,2 +1,3 @@
 # patch notes
 - patch 1 — buddy-vibe — a tiny shared status
+- patch 2 — buddy-vibe — a tiny shared status

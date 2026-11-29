@@ -16,3 +16,4 @@
 - patch 15 — buddy-vibe — a tiny shared status
 - patch 16 — buddy-vibe — a tiny shared status
 - patch 1 — buddy-vibe — a tiny shared status
+- patch 2 — buddy-vibe — a tiny shared status

@@ -1,0 +1,28 @@
+:root{
+  --bg:#fdf6f0; --ink:#4a3f55; --mut:#a897b3; --card:#fff;
+  --line:#f0e2ee; --acc:#e77fb1; --acc2:#8f7fd4;
+}
+*{box-sizing:border-box;margin:0}
+body{background:linear-gradient(160deg,#fdeef5,#f3ecff 60%,#e8f4ff);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;font:16px/1.6 ui-rounded,"Segoe UI",system-ui,sans-serif;color:var(--ink)}
+.card{width:min(480px,94vw);background:var(--card);border-radius:28px;padding:32px 28px;box-shadow:0 20px 60px rgba(160,120,190,.15);border:1px solid var(--line)}
+header{text-align:center;margin-bottom:20px}
+h1{font-size:32px;letter-spacing:-.5px}
+h1 .dot{color:var(--acc)}
+.tagline{color:var(--mut);font-size:14px;margin-top:4px}
+.lang{margin-top:10px}
+.lang button{background:none;border:1px solid var(--line);border-radius:99px;padding:4px 12px;margin:0 4px;cursor:pointer;color:var(--mut);font:inherit;font-size:13px}
+.lang button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+h2{font-size:12px;text-transform:uppercase;letter-spacing:.14em;color:var(--mut);margin:18px 0 10px}
+.buddies,.vibes{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.bud,.vib{font-size:22px;background:var(--bg);border:2px solid transparent;border-radius:16px;padding:8px 12px;cursor:pointer;transition:.15s}
+.bud{font-size:30px;padding:10px 14px}
+.bud.sel,.vib.sel{border-color:var(--acc);background:#fff0f7;transform:scale(1.08)}
+.vib{font-size:18px}
+.statusbox{margin-top:24px;text-align:center;background:linear-gradient(135deg,#fff0f7,#f3ecff);border-radius:20px;padding:20px}
+.big{font-size:34px}
+.sub{color:var(--mut);font-size:13px;margin-top:4px}
+.roomrow{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:14px;font-size:14px;color:var(--mut);flex-wrap:wrap}
+.roomrow code{background:#fff;border:1px solid var(--line);border-radius:8px;padding:3px 10px;font-size:14px;color:var(--acc2)}
+button.primary{background:var(--acc);color:#fff;border:0;border-radius:12px;padding:8px 16px;font:inherit;font-weight:600;cursor:pointer}
+footer{margin-top:18px;text-align:center;color:var(--mut);font-size:12px}
+@media(max-width:420px){.big{font-size:26px}}

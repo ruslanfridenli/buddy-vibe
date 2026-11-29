@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>buddy-vibe — a tiny shared status</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="card">
+  <header>
+    <h1>buddy-vibe <span class="dot">☁️</span></h1>
+    <p class="tagline" data-i="tagline">no noise, no calls — just gentle presence. pick your buddy, tap your vibe, share the link.</p>
+    <nav class="lang"><button data-lang="en" class="on">en</button><button data-lang="de">de</button></nav>
+  </header>
+
+  <section>
+    <h2 data-i="buddy">your buddy</h2>
+    <div class="buddies" id="buddies"></div>
+  </section>
+
+  <section>
+    <h2 data-i="vibe">your vibe</h2>
+    <div class="vibes" id="vibes"></div>
+  </section>
+
+  <section class="statusbox">
+    <div class="big" id="status-big">🐱 · 😴</div>
+    <div class="sub" id="status-sub"></div>
+    <div class="roomrow">
+      <span data-i="room">room code</span>
+      <code id="room">—</code>
+      <button id="copy" class="primary" data-i="copy">copy link</button>
+    </div>
+  </section>
+
+  <footer><p>zero tracking · no accounts · everything stays in the url &amp; this browser · <span data-i="disc">made for two</span></p></footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

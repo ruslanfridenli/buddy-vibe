@@ -1,6 +1,6 @@
 # buddy-vibe — a tiny shared status
 
-A cozy web version of the sharedstatus idea: pick a buddy emoji, tap your current vibe, get a shareable room-code link. Zero tracking, no accounts — the whole state lives in the url hash and localStorage. German/English.
+a cozy web version of the sharedstatus idea: pick a buddy emoji, tap your current vibe, get a shareable room-code link. zero tracking, no accounts — the whole state lives in the url hash and localstorage. german/english.
 
 <div align="center">
 
@@ -8,13 +8,13 @@ A cozy web version of the sharedstatus idea: pick a buddy emoji, tap your curren
 ![stack](https://img.shields.io/badge/stack-html%2Fcss%2Fjs-orange)
 ![pages](https://img.shields.io/badge/github%20pages-live-brightgreen)
 
-**[Live Demo](https://ruslanfridenli.github.io/buddy-vibe/)** · **[Deutsch ↓](#-deutsch)**
+**[live demo](https://ruslanfridenli.github.io/buddy-vibe/)** · **[deutsch ↓](#-deutsch)**
 
 </div>
 
 ---
 
-## Screenshots
+## screenshots
 
 ![desktop-main.png](docs/screenshots/desktop-main.png)
 
@@ -22,16 +22,16 @@ A cozy web version of the sharedstatus idea: pick a buddy emoji, tap your curren
 
 ![mobile-main.png](docs/screenshots/mobile-main.png)
 
-## Features
+## features
 
-- Six cute buddy companions
-- Eight mood/vibe chips
-- Shareable room-code link (state in url hash)
-- Instant restore when opening a shared link
-- German/English one-tap switch
-- Zero tracking — no accounts, no backend
+- six cute buddy companions
+- eight mood/vibe chips
+- shareable room-code link (state in url hash)
+- instant restore when opening a shared link
+- german/english one-tap switch
+- zero tracking — no accounts, no backend
 
-## Local development
+## local development
 
 ```bash
 git clone https://github.com/ruslanfridenli/buddy-vibe.git
@@ -40,26 +40,26 @@ cd buddy-vibe
 npx serve .
 ```
 
-No build step, no dependencies — pure static site.
+no build step, no dependencies — pure static site.
 
 ---
 
-## 🇩🇪 Deutsch
+## 🇩🇪 deutsch
 
 ### buddy-vibe — ein winziger geteilter status
 
-Eine gemütliche web-version der sharedstatus-idee: buddy-emoji wählen, vibe antippen, teilbaren raum-code-link bekommen. null tracking, keine accounts — der komplette zustand steckt im url-hash und localstorage. deutsch/englisch.
+eine gemütliche web-version der sharedstatus-idee: buddy-emoji wählen, vibe antippen, teilbaren raum-code-link bekommen. null tracking, keine accounts — der komplette zustand steckt im url-hash und localstorage. deutsch/englisch.
 
-### Funktionen
+### funktionen
 
-- Sechs süße buddy-begleiter
-- Acht stimmungs-chips
-- Teilbarer raum-code-link (zustand im url-hash)
-- Sofortige wiederherstellung beim Öffnen
-- Deutsch/englisch per tippen
-- Null tracking — keine accounts, kein backend
+- sechs süße buddy-begleiter
+- acht stimmungs-chips
+- teilbarer raum-code-link (zustand im url-hash)
+- sofortige wiederherstellung beim öffnen
+- deutsch/englisch per tippen
+- null tracking — keine accounts, kein backend
 
-### Lokale Entwicklung
+### lokale entwicklung
 
 ```bash
 git clone https://github.com/ruslanfridenli/buddy-vibe.git
@@ -67,18 +67,14 @@ cd buddy-vibe
 npx serve .
 ```
 
-Reine statische Seite — kein Build-Schritt, keine Abhängigkeiten.
+reine statische seite — kein build-schritt, keine abhängigkeiten.
 
 ---
 
-## ☕ Support / Unterstützen
+## ☕ support / unterstützen
 
-Wenn dir diese Website beim Lernen hilft, würde mir eine Spende sehr viel bedeuten und dabei helfen, sie weiterzuentwickeln. Alternativ kannst du das Projekt mit einem Stern im github repo unterstützen. Vielen Dank!
-
-- Solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
-- Ethereum: `0x9c4fE1B2e9a1A9c22312c8296BB088Ca0e8F1B4e`
-- Bitcoin: `bc1p2jltk9ya9kyzv35d8kxn7mmg9jqkx66cqtgzqwe75zlr4v9jk4hsv468q7`
+- solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
 
 ---
 
-Made with care. Feedback welcome via issues.
+made with care. feedback welcome via issues.
